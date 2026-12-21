@@ -1,5 +1,10 @@
 # Änderungen
 
+## v2.0.0 – 21.12.2026 (Datensatz 2.0.0)
+- Neue Datenbank der Primärdokumente statt Abschnitten: 18 Tabellen, 763 129 Einträge; Schlüssel aus amtlichen Verzeichnissen; Dokumente vollständig mit Gültigkeitsdaten der Fassungen; Lizenz je Zeile (`lizenz`, Tabelle `lizenz_teil`).
+- Hugging Face: Parquet je Tabelle und PostgreSQL-Archiv (`pg_restore --no-owner --no-privileges`); Version 1.1.1 bleibt unter dem Tag `v1.1.1` abrufbar.
+- `datensatz_2.0.0/`: Beschreibung (DE/EN) mit Register bekannter Fehler (Behebung in Version 2.1), Tabellenschema, Zählung, Lizenzen.
+
 ## v0.4.3 – 14.11.2026
 - `SECURITY.md`: Meldung von Sicherheitslücken an kontakt@leckermath.de (nicht als öffentliches Issue), unterstützte Version, Projektführung (ein Maintainer, Änderungen über CHANGELOG und Git-Tags).
 

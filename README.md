@@ -1,4 +1,10 @@
-# LeckerMath-Korpus: Skripte zu Aufbau und Prüfung
+# LeckerMath-Korpus: deutsches Steuerrecht — Datenbank 2.0.0 und Skripte
+
+**Neu: Datensatz 2.0.0 (21.12.2026).** Eine neue Datenbank der Primärdokumente: 763 129 Einträge, Schlüssel aus amtlichen Verzeichnissen (FNA, ECLI, CELEX, Fundstellen), jedes Dokument vollständig, Lizenz je Zeile. 262 198 Einträge mit Volltext (7,3 Mrd. Zeichen), die übrigen mit Schlüssel und bibliografischen Angaben. Beschreibung, Lizenzen und bekannte Fehler: [`datensatz_2.0.0/README.md`](datensatz_2.0.0/README.md); Tabellenschema: [`datensatz_2.0.0/SCHEMA.sql`](datensatz_2.0.0/SCHEMA.sql); Zählung: [`datensatz_2.0.0/STATISTIK.md`](datensatz_2.0.0/STATISTIK.md). Daten (Parquet und PostgreSQL-Archiv): [huggingface.co/datasets/sevriukov/german-tax-law-corpus](https://huggingface.co/datasets/sevriukov/german-tax-law-corpus).
+
+*New: dataset 2.0.0 (21 Dec 2026) — a new database of primary documents: 763,129 records with keys from official registers, whole documents, licence per row; 262,198 with full text (7.3 bn characters). Version 1.1.1 and the scripts below belong to the earlier corpus.*
+
+## Skripte zu Version 1.x / Scripts of version 1.x
 
 Skripte, mit denen der offene Teil des Korpus (Datensatz `german-tax-law-corpus`) aus amtlichen Quellen aufgebaut, geteilt und geprüft wurde. Kommentare im Code sind auf Russisch.
 
@@ -24,7 +30,8 @@ Skripte, mit denen der offene Teil des Korpus (Datensatz `german-tax-law-corpus`
 | 13.11.2026 | v0.4.0 | 1.1 → 1.1.1 (13.11.2026) | Abgleich mit Tabellenschicht, Gliederungsbaum, ungekürzte Überschriften, Ausfuhr ohne nicht öffentliche Dokumente, Datenbankzugang ohne Passwort im Code |
 | 14.11.2026 | v0.4.1 | 1.1.1 | Lizenz des Codes Apache-2.0 (`LICENSE`, `NOTICE`); Datensatz bleibt CC BY 4.0 |
 | 14.11.2026 | v0.4.2 | 1.1.1 | `funding.json` für den Förderkatalog FLOSS/fund |
-| 14.11.2026 | **v0.4.3** | **1.1.1** | `SECURITY.md` (Meldeweg, Projektführung) |
+| 14.11.2026 | v0.4.3 | 1.1.1 | `SECURITY.md` (Meldeweg, Projektführung) |
+| **21.12.2026** | **v2.0.0** | **2.0.0** | Neue Datenbank der Primärdokumente (Schlüssel aus amtlichen Verzeichnissen, Lizenz je Zeile); Beschreibung, Schema und Zählung in `datensatz_2.0.0/` |
 
 Beschreibung der Datenbank: [leckermath.de/steuerbasis.html](https://leckermath.de/steuerbasis.html) · Datensatz: [huggingface.co/datasets/sevriukov/german-tax-law-corpus](https://huggingface.co/datasets/sevriukov/german-tax-law-corpus)
 
@@ -55,4 +62,4 @@ Kein Rechts- oder Steuerrat. Keine externe Bewertung, keine Prüfung durch eine 
 
 ## Lizenz
 
-Code (Skripte in `src/`): Apache-2.0 (`LICENSE`, `NOTICE`; © 2026 Sergei Sevriukov). Der Datensatz auf Hugging Face steht unter CC BY 4.0; daran ändert sich nichts.
+Code (Skripte in `src/`): Apache-2.0 (`LICENSE`, `NOTICE`; © 2026 Sergei Sevriukov). Datensatz 1.1.1: CC BY 4.0. Datensatz 2.0.0: Lizenz je Zeile (Zusammenstellung CC BY 4.0, Teil aus Open Legal Data ODbL 1.0, Texte amtliche Werke nach § 5 UrhG oder Bedingungen der Quelle) — `datensatz_2.0.0/LICENSE.md`.
