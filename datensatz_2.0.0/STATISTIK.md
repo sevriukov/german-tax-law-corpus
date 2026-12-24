@@ -7,7 +7,7 @@ Ausgabe / release: Version 2.0.0, Stand 2026-12-21. Alle Zahlen aus der Datenban
 | | DE | EN | Anzahl / count |
 |---|---|---|---:|
 | 1 | Datensätze | records | 763 129 |
-| 2 | davon mit Volltext | with full text | 262 198 |
+| 2 | davon mit Volltext | with full text | 261 991 (+ 207 nur Überschrift / heading only) |
 | 3 | nur Schlüssel und Metadaten (in Tabellen mit Textspalte) | key and metadata only (in tables with a text column) | 470 202 |
 | 4 | Zeichen Volltext | characters of full text | 7 312 499 851 |
 | 5 | Parquet-Dateien | Parquet files | 19 |
